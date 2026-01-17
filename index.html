@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎨 Brat Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎨 Brat Generator</h1>
+        
+        <!-- Preview Section -->
+        <div class="preview-section">
+            <div id="previewContainer" class="preview-container">
+                <canvas id="bratCanvas"></canvas>
+            </div>
+        </div>
+        
+        <!-- Controls -->
+        <div class="controls">
+            <!-- Background Color -->
+            <div class="control-group">
+                <label>🎨 Background:</label>
+                <div class="color-options">
+                    <button class="color-btn active" data-color="black" style="background: #000;"></button>
+                    <button class="color-btn" data-color="white" style="background: #fff; border: 2px solid #ddd;"></button>
+                </div>
+            </div>
+            
+            <!-- Text Input -->
+            <div class="control-group">
+                <label for="bratText">📝 Teks:</label>
+                <input type="text" id="bratText" placeholder="Masukkan teks Anda..." value="brat">
+            </div>
+            
+            <!-- Font Size -->
+            <div class="control-group">
+                <label for="fontSize">📏 Ukuran Font:</label>
+                <input type="range" id="fontSize" min="20" max="120" value="60">
+                <span id="fontSizeValue">60px</span>
+            </div>
+            
+            <!-- Text Color -->
+            <div class="control-group">
+                <label>🎨 Warna Teks:</label>
+                <div class="color-options">
+                    <button class="text-color-btn active" data-color="#000000" style="background: #000;"></button>
+                    <button class="text-color-btn" data-color="#FFFFFF" style="background: #fff; border: 2px solid #ddd;"></button>
+                    <button class="text-color-btn" data-color="#00FF00" style="background: #00FF00;"></button>
+                    <button class="text-color-btn" data-color="#FF00FF" style="background: #FF00FF;"></button>
+                    <button class="text-color-btn" data-color="#00FFFF" style="background: #00FFFF;"></button>
+                    <button class="text-color-btn" data-color="#FFFF00" style="background: #FFFF00;"></button>
+                </div>
+            </div>
+            
+            <!-- Font Family -->
+            <div class="control-group">
+                <label for="fontFamily">🔤 Font:</label>
+                <select id="fontFamily">
+                    <option value="Arial Black">Arial Black</option>
+                    <option value="Impact">Impact</option>
+                    <option value="Georgia">Georgia</option>
+                    <option value="Times New Roman">Times New Roman</option>
+                    <option value="Courier New">Courier New</option>
+                    <option value="Verdana">Verdana</option>
+                </select>
+            </div>
+            
+            <!-- Text Alignment -->
+            <div class="control-group">
+                <label>📐 Posisi Teks:</label>
+                <div class="align-options">
+                    <button class="align-btn active" data-align="center">⬆️ Atas</button>
+                    <button class="align-btn" data-align="middle">⬅️⬆️ Tengah</button>
+                    <button class="align-btn" data-align="bottom">⬇️ Bawah</button>
+                </div>
+            </div>
+            
+            <!-- Padding -->
+            <div class="control-group">
+                <label for="padding">📐 Padding:</label>
+                <input type="range" id="padding" min="0" max="100" value="40">
+                <span id="paddingValue">40px</span>
+            </div>
+        </div>
+        
+        <!-- Action Buttons -->
+        <div class="actions">
+            <button id="downloadBtn" class="btn-primary">
+                📥 Download Gambar
+            </button>
+            <button id="copyBtn" class="btn-secondary">
+                📋 Copy ke Clipboard
+            </button>
+            <button id="resetBtn" class="btn-secondary">
+                🔄 Reset
+            </button>
+        </div>
+        
+        <!-- Tips -->
+        <div class="tips">
+            <h3>💡 Tips:</h3>
+            <ul>
+                <li>Gunakan background hitam + teks putih untuk style klasik</li>
+                <li>Gunakan brat green (#00FF00) untuk style Charli XCX</li>
+                <li>Klik "Download Gambar" untuk menyimpan ke device</li>
+                <li>Klik "Copy ke Clipboard" untuk langsung paste dimana saja</li>
+            </ul>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
